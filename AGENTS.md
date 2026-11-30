@@ -3,7 +3,7 @@
 A React Native workshop starter. It is deliberately minimal — attendees build the app up step by
 step during the workshop, so keep things simple and obvious rather than clever.
 
-Expo SDK 57 / React Native 0.86 / React 19.2, TypeScript `strict`, styled with `StyleSheet`.
+Expo SDK 58 / React Native 0.88 / React 19.3, TypeScript `strict`, styled with `StyleSheet`.
 
 # Project structure
 

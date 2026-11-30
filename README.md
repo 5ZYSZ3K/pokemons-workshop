@@ -16,8 +16,8 @@ Slajdy z warsztatów: [react-native-presentation.pdf](docs/react-native-presenta
 
 ## Czego potrzebujesz
 
-- Node.js w wersji LTS (20 lub nowszej) — razem z nim dostajesz `npm` i `npx`
-- aplikacja **Expo Go** na telefonie ([Android](https://play.google.com/store/apps/details?id=host.exp.exponent) lub [iOS](https://apps.apple.com/app/expo-go/id982107779))
+- Node.js w wersji LTS (22.13 lub nowszej) — razem z nim dostajesz `npm` i `npx`
+- aplikacja **Expo Go** na telefonie, zaktualizowana do najnowszej wersji ([Android](https://play.google.com/store/apps/details?id=host.exp.exponent) lub [iOS](https://apps.apple.com/app/expo-go/id982107779))
 - darmowe **konto Expo** — załóż je na [expo.dev/signup](https://expo.dev/signup)
 - **zalogowanie się na konto Expo** w Expo Go (zakładka _Profile_) i na komputerze:
 
